@@ -48,7 +48,7 @@ The sort buttons work with the keyboard (Tab, then Enter or Space). The sorted c
 * Tables with merged cells are not sorted, and tables with cells that span several rows are not searched, because moving or hiding their rows would break them.
 * Only the body rows move or hide. The footer row stays at the bottom, and its totals are not recalculated for a search. For the same reason the download leaves the footer out while a search is active.
 
-**Light.** One readable JavaScript file (about 37 KB, 11 KB compressed) and a 10 KB stylesheet, loaded only on pages that have a table using one of these tools. Without JavaScript the table shows as a normal table and the search field and download button stay hidden. The CSV file is made in the visitor's browser; nothing is sent to your server or anywhere else. No jQuery, no external requests, no tracking, no settings stored in the database. The setting is saved in the block itself, so deactivating the plugin leaves your tables as normal tables.
+**Light.** One readable JavaScript file (about 38 KB, 12 KB compressed) and a 10 KB stylesheet, loaded only on pages that have a table using one of these tools. Without JavaScript the table shows as a normal table and the search field and download button stay hidden. The CSV file is made in the visitor's browser; nothing is sent to your server or anywhere else. No jQuery, no external requests, no tracking, no settings stored in the database. The setting is saved in the block itself, so deactivating the plugin leaves your tables as normal tables.
 
 == Installation ==
 

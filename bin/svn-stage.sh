@@ -28,6 +28,11 @@ if ls .wordpress-org/*.png >/dev/null 2>&1; then
 	mkdir -p "$svn_dir/assets"
 	cp .wordpress-org/*.png "$svn_dir/assets/"
 fi
+# The Live Preview button on the plugin page reads assets/blueprints/blueprint.json.
+if [ -f .wordpress-org/blueprints/blueprint.json ]; then
+	mkdir -p "$svn_dir/assets/blueprints"
+	cp .wordpress-org/blueprints/blueprint.json "$svn_dir/assets/blueprints/"
+fi
 find "$svn_dir" -name .DS_Store -not -path '*/.svn/*' -delete
 cd "$svn_dir"
 # Before anything is added: the folders hold only what may be published.

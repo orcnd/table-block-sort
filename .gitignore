@@ -7,3 +7,4 @@ verify/.playground/
 .remember/
 .playwright-mcp/
 __pycache__/
+.factory/
